@@ -4,7 +4,7 @@
 
 **Please do not open public issues for security vulnerabilities.**
 
-If you discover a security vulnerability in FlowRouter, please email security@flowrouter.dev with:
+If you discover a security vulnerability in FlowRouter, please email maaz.ai.enthusiast@gmail.com with:
 
 - Description of the vulnerability
 - Steps to reproduce
